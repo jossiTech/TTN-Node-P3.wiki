@@ -35,7 +35,8 @@ If you only need the enclosure you can find it easily by searching for "strabubo
 
 # Assembling and Soldering the PCB
 
-You find the necessary components in the [Eagle-Files.](https://github.com/jossiTech/TTN-Node-P3/tree/master/Eagle-files) Solder the components on the right position of the board, the positions are labeled, it is not difficult.
+You find the necessary components in the [Eagle-Files.](https://github.com/jossiTech/TTN-Node-P3/tree/master/Eagle-files) Solder the components on the right position of the board, the positions are labeled.
+I have used no SMD-Devices, so you need no special devices to build the board, soldering the used components is not very difficult. :-)
 
 Be aware that you need to burn a bootloader onto the ATmega328p. A suitable tutorial how to do this can be found on the Arduino-Webpage ([Link](https://www.arduino.cc/en/Tutorial/ArduinoToBreadboard))
 
