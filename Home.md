@@ -50,11 +50,6 @@ To upload sketches to the board simple connect a FTDI-Module to the FTDI-Connect
 ![Select the right board in the Arduino IDE](https://github.com/jossiTech/TTN-Node-P3/blob/master/images/JT-P3-1.1-ArduinoIDE.JPG)
 
 
-
-
-
-
-
 [Here](https://github.com/jossiTech/TTN-Node-P2/tree/master/code) you can find the sketch that work fine for the board, feel free to use and modify it for your needs.
 
 I descirbed HERE (add LINK) a straightforward way to visualize 4 temperatures and the humidity on Cayenne.
