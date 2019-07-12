@@ -2,7 +2,7 @@
 
 ### Evaluation Board with nice Enclosure, providing plenty diffrent ports, programmable with Arduino IDE
 
-![Universal TTN Node](https://github.com/jossiTech/TTN-Node-P3/blob/master/images/JT-P3-1.1-close.JPG)
+![Universal TTN Node](https://github.com/jossiTech/TTN-Node-P3/blob/master/images/JT-P3-1.1-close2.JPG)
 
 
 # Introduction
