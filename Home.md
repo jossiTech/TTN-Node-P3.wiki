@@ -1,14 +1,14 @@
-(#LoRaWAN #The Things Network # TTN Universal Node  #ATmega 328p #RFM95W #1 Wire Busses #I2C #DHT11)
+(#LoRaWAN #The Things Network # TTN Universal Node  #ATmega 328p #RFM95W #Arduino #1 Wire Busses #I2C #DHT11)
 
-### Evaluation Board with nice Enclosure, providing plenty diffrent ports
+### Evaluation Board with nice Enclosure, providing plenty diffrent ports, programmable with Arduino IDE
 
 ![Universal TTN Node](https://github.com/jossiTech/TTN-Node-P3/blob/master/images/JT-P3-1.1-close.JPG)
 
 
 # Introduction
 
-I wanted a universal Node for The Things Network that provides diffrent ports for diffrent Purposes.
-Because I don´t really like Breadboards I decided to design a little PCB that fits in a suitable enclosure.
+I wanted a universal Node for The Things Network that provides diffrent ports for diffrent Purposes and I want it to be easily programmable with Arduino IDE, like a standard Arduino Board (eg. Arduino Uno).
+Furthermore I want that it fit in a suitable enclosure without the need to do Milling-Work on that enclosure.
 
 The PCB provides the following Ports:
 
@@ -44,7 +44,9 @@ I have used no SMD-Devices, so you need no special devices to build the board, s
 Be aware that you need to burn a bootloader onto the ATmega328p. A suitable tutorial how to do this can be found on the Arduino-Webpage ([Link](https://www.arduino.cc/en/Tutorial/ArduinoToBreadboard))
 
 ![Connecting FTDI-Module](https://github.com/jossiTech/TTN-Node-P3/blob/master/images/JT-P3-1.1-FTDI.JPG)
+
 To upload sketches to the board simple connect a FTDI-Module to the FTDI-Connector-Port on the PCB, the FTDI-Module can be connected to an USB-Port on your computer so you can upload Arduino-Sketches from the Arduino IDE. Be aware tho choose "Arduino Nano 328p" in the Arduino IDE.
+
 ![Select the right board in the Arduino IDE](https://github.com/jossiTech/TTN-Node-P3/blob/master/images/JT-P3-1.1-ArduinoIDE.JPG)
 
 
