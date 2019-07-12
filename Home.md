@@ -45,7 +45,7 @@ Be aware that you need to burn a bootloader onto the ATmega328p. A suitable tuto
 
 ![Connecting FTDI-Module](https://github.com/jossiTech/TTN-Node-P3/blob/master/images/JT-P3-1.1-FTDI.JPG)
 To upload sketches to the board simple connect a FTDI-Module to the FTDI-Connector-Port on the PCB, the FTDI-Module can be connected to an USB-Port on your computer so you can upload Arduino-Sketches from the Arduino IDE. Be aware tho choose "Arduino Nano 328p" in the Arduino IDE.
-
+![Select the right board in the Arduino IDE](https://github.com/jossiTech/TTN-Node-P3/blob/master/images/JT-P3-1.1-ArduinoIDE.JPG)
 
 
 
