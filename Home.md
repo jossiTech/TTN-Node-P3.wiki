@@ -27,9 +27,9 @@ The PCB provides the following Ports:
 
 The node consist of an ATmega328p Microcontroller and a RFM95W Radio to communicate with „The Things Network.“ The RFM95W-Radio-Model use 3.3 Volt, fortunately the 328p Microcontroller can also operate with 3.3V, so no level shifting is necessary.
 
-If you want to build this Node you can use the provided EAGLE-Files, you ca find them [here.](https://github.com/jossiTech/TTN-Node-P3/tree/master/Eagle-files) 
+I provide the EAGLE-Files, you can use and modify them as you wish. You find the files [here.](https://github.com/jossiTech/TTN-Node-P3/tree/master/Eagle-files) 
 
-You can also purchase the PCB (or a Kit with all necessary components and the enclosure) on [Tindie.](https://www.tindie.com/stores/jossitech/)
+But you can also purchase the PCB (or a Kit with all necessary components and the enclosure) here on [Tindie.](https://www.tindie.com/stores/jossitech/)
  
 If you only need the enclosure you can find it easily by searching for "strabubox 524"
 
