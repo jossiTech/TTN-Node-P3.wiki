@@ -2,7 +2,7 @@
 
 ### Evaluation Board with nice Enclosure, providing plenty diffrent ports
 
-![Universal TTN Node](https://github.com/jossiTech/TTN-Node-P3/blob/master/images/IMG_20190712_100818.JPG)
+![Universal TTN Node](https://github.com/jossiTech/TTN-Node-P3/blob/master/images/JT-P3-1.1.JPG)
 
 
 # Introduction
