@@ -1,6 +1,6 @@
 (#LoRaWAN #The Things Network # TTN Universal Node  #ATmega 328p #RFM95W #Arduino #1 Wire Busses #I2C #DHT11)
 
-### Evaluation Board with nice Enclosure, providing plenty diffrent ports, programmable with Arduino IDE
+### Universal Node for The Things Network TTN, providing plenty diffrent ports, programmable with Arduino IDE
 
 ![Universal TTN Node](https://github.com/jossiTech/TTN-Node-P3/blob/master/images/JT-P3-1.1-close2.JPG)
 
