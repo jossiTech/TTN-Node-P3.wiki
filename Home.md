@@ -7,8 +7,8 @@
 
 # Introduction
 
-I wanted a universal Node for The Things Network that provides diffrent ports for diffrent Purposes and I want it to be easily programmable with Arduino IDE, like a standard Arduino Board (eg. Arduino Uno).
-Furthermore I want that it fit in a suitable enclosure without the need to do Milling-Work on that enclosure.
+I wanted a universal Node for The Things Network that provides different ports for different Purposes and I want it to be easily programmable with Arduino IDE, like a standard Arduino Board (eg. Arduino Uno).
+Furthermore I want that it fits in a suitable enclosure without the need to do Milling-Work on that enclosure.
 
 The PCB provides the following Ports:
 
@@ -25,7 +25,7 @@ The PCB provides the following Ports:
 
 
 
-The node consist of an ATmega328p Microcontroller and a RFM95W Radio to communicate with „The Things Network.“ The RFM95W-Radio-Model use 3.3 Volt, fortunately the 328p Microcontroller can also operate with 3.3V, so no level shifting is necessary.
+The node consists of an ATmega328p Microcontroller and a RFM95W Radio to communicate with „The Things Network.“ The RFM95W-Radio-Model use 3.3 Volt, fortunately the 328p Microcontroller can also operate with 3.3V, so no level shifting is necessary.
 
 I provide the EAGLE-Files, you can use and modify them as you wish. You find the files [here.](https://github.com/jossiTech/TTN-Node-P3/tree/master/Eagle-files) 
 
@@ -45,12 +45,12 @@ Be aware that you need to burn a bootloader onto the ATmega328p. A suitable tuto
 
 ![Connecting FTDI-Module](https://github.com/jossiTech/TTN-Node-P3/blob/master/images/JT-P3-1.1-FTDI.JPG)
 
-To upload sketches to the board simple connect a FTDI-Module to the FTDI-Connector-Port on the PCB, the FTDI-Module can be connected to an USB-Port on your computer so you can upload Arduino-Sketches from the Arduino IDE. Be aware tho choose "Arduino Nano 328p" in the Arduino IDE.
+To upload sketches to the board simple connect a FTDI-Module to the FTDI-Connector-Port on the PCB, the FTDI-Module can be connected to an USB-Port on your computer so you can upload Arduino-Sketches from the Arduino IDE. Be aware to choose "Arduino Nano 328p" in the Arduino IDE.
 
 ![Select the right board in the Arduino IDE](https://github.com/jossiTech/TTN-Node-P3/blob/master/images/JT-P3-1.1-ArduinoIDE.JPG)
 
 
-[Here](https://github.com/jossiTech/TTN-Node-P3/blob/master/code/JT-P3-1.1-Example%20Arduino%20Sketch) you can find the sketch that work fine for the board, feel free to use and modify it for your needs.
+[Here](https://github.com/jossiTech/TTN-Node-P3/blob/master/code/JT-P3-1.1-Example%20Arduino%20Sketch) you can find the sketch that works fine for the board, feel free to use and modify it for your needs.
 
 
 
