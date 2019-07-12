@@ -20,6 +20,11 @@ The PCB provides the following Ports:
 * Socket to connect an FTDI-Module for uploading new sketches
 * SMA-Connector for Antenna
 
+![Universal TTN Node PCB](https://github.com/jossiTech/TTN-Node-P3/blob/master/images/JT-P3-1.1-PCB.JPG)
+![Universal TTN Node PCB](https://github.com/jossiTech/TTN-Node-P3/blob/master/images/JT-P3-1.1-PCB-assembled.JPG)
+
+
+
 The node consist of an ATmega328p Microcontroller and a RFM95W Radio to communicate with „The Things Network.“ The RFM95W-Radio-Model use 3.3 Volt, fortunately the 328p Microcontroller can also operate with 3.3V, so no level shifting is necessary.
 
 If you want to build this Node you can use the provided EAGLE-Files, you ca find them [here.](https://github.com/jossiTech/TTN-Node-P3/tree/master/Eagle-files) 
