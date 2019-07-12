@@ -2,6 +2,9 @@
 
 ### Evaluation Board with nice Enclosure, providing plenty diffrent ports
 
+![Universal TTN Node](https://github.com/jossiTech/TTN-Node-P3/blob/master/images/IMG_20190712_100818.JPG)
+
+
 # Introduction
 
 I wanted a universal Node for The Things Network that provides diffrent ports for diffrent Purposes.
