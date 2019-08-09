@@ -29,7 +29,7 @@ The node consists of an ATmega328p Microcontroller and a RFM95W Radio to communi
 
 I provide the EAGLE-Files, you can use and modify them as you wish. You find the files [here.](https://github.com/jossiTech/TTN-Node-P3/tree/master/Eagle-files) 
 
-But you can also purchase the PCB (or a Kit with all necessary components and the enclosure) here on [Tindie.](https://www.tindie.com/stores/jossitech/)
+But you can also purchase the PCB (or a Kit with all necessary components, 328p with burned bootloader and the enclosure) here on [Tindie.](https://www.tindie.com/stores/jossitech/)
  
 If you only need the enclosure you can find it easily by searching for "strabubox 524"
 
