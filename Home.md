@@ -41,7 +41,7 @@ I have used no SMD-Devices, so you need no special devices to build the board, s
 
 # Uploading a sketch to the PCB
 
-Be aware that you need to burn a bootloader onto the ATmega328p. A suitable tutorial how to do this can be found on the Arduino-Webpage ([Link](https://www.arduino.cc/en/Tutorial/ArduinoToBreadboard))
+Be aware that you need to burn a bootloader onto the ATmega328p. A suitable tutorial how to do this can be found on the Arduino-Webpage ([Link](https://www.arduino.cc/en/Tutorial/ArduinoToBreadboard)). If you purchased the Kit from me on Tindie, the bootloader is already on the Microcontroller.
 
 ![Connecting FTDI-Module](https://github.com/jossiTech/TTN-Node-P3/blob/master/images/JT-P3-1.1-FTDI.JPG)
 
